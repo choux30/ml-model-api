@@ -1,0 +1,13 @@
+[project]
+name = "caliber-service"
+version = "1.0.0"
+requires-python = ">=3.12"
+[tool.pytest.ini_options]
+testpaths=["tests"]
+[tool.ruff]
+line-length=103
+[tool.mypy]
+ignore_missing_imports=true
+check_untyped_defs=true
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I"]

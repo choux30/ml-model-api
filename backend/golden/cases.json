@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "GC-001",
+    "input": {
+      "channel": "Online upload",
+      "pages": 0,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Page count outside range 1\u201360"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-002",
+    "input": {
+      "channel": "Online upload",
+      "pages": 1,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is at minimum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.31801065,
+      0.32201065
+    ]
+  },
+  {
+    "id": "GC-003",
+    "input": {
+      "channel": "Online upload",
+      "pages": 2,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is near minimum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.31637491,
+      0.32037491
+    ]
+  },
+  {
+    "id": "GC-004",
+    "input": {
+      "channel": "Online upload",
+      "pages": 59,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is near maximum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.23120455,
+      0.23520455
+    ]
+  },
+  {
+    "id": "GC-005",
+    "input": {
+      "channel": "Online upload",
+      "pages": 60,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is at maximum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.22986123,
+      0.23386123
+    ]
+  },
+  {
+    "id": "GC-006",
+    "input": {
+      "channel": "Online upload",
+      "pages": 61,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Page count outside range 1\u201360"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-007",
+    "input": {
+      "channel": "Online upload",
+      "pages": null,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Page count is missing.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Page count missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-008",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": -1,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Missing fields outside range 0\u201315"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-009",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 0,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is at minimum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.28500568,
+      0.28900568
+    ]
+  },
+  {
+    "id": "GC-010",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 1,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is near minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.36976559999999997,
+      0.3737656
+    ]
+  },
+  {
+    "id": "GC-011",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 14,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is near maximum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.98684369,
+      0.99084369
+    ]
+  },
+  {
+    "id": "GC-012",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 15,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is at maximum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.99038395,
+      0.99438395
+    ]
+  },
+  {
+    "id": "GC-013",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 16,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Missing fields outside range 0\u201315"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-014",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": null,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing fields is missing.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Missing fields missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-015",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": -0.01,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Legibility outside range 0\u20131"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-016",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is at minimum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.92671244,
+      0.93071244
+    ]
+  },
+  {
+    "id": "GC-017",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.01,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is near minimum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.92438082,
+      0.92838082
+    ]
+  },
+  {
+    "id": "GC-018",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.99,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is near maximum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.29367566,
+      0.29767566
+    ]
+  },
+  {
+    "id": "GC-019",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 1,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is at maximum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.28650143,
+      0.29050143
+    ]
+  },
+  {
+    "id": "GC-020",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 1.01,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Legibility outside range 0\u20131"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-021",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": null,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Legibility is missing.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Legibility missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-022",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": -1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Duplicate pages outside range 0\u201312"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-023",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 0,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is at minimum.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.29238962,
+      0.29638962
+    ]
+  },
+  {
+    "id": "GC-024",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is near minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322419,
+      0.46722419
+    ]
+  },
+  {
+    "id": "GC-025",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 11,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is near maximum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.99726064,
+      1
+    ]
+  },
+  {
+    "id": "GC-026",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 12,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is at maximum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.99764527,
+      1
+    ]
+  },
+  {
+    "id": "GC-027",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 13,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Duplicate pages outside range 0\u201312"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-028",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": null,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Duplicate pages is missing.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Duplicate pages missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-029",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": -1,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Submission hour outside range 0\u201323"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-030",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 0,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is at minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46320015,
+      0.46720015
+    ]
+  },
+  {
+    "id": "GC-031",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 1,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is near minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46320234,
+      0.46720234
+    ]
+  },
+  {
+    "id": "GC-032",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 22,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is near maximum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46324822,
+      0.46724822
+    ]
+  },
+  {
+    "id": "GC-033",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 23,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is at maximum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46325041,
+      0.46725041
+    ]
+  },
+  {
+    "id": "GC-034",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 24,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Submission hour outside range 0\u201323"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-035",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": null,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Submission hour is missing.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Submission hour missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-036",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": -1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Prior corrections outside range 0\u201310"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-037",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 0,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is at minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.39335491,
+      0.39735491
+    ]
+  },
+  {
+    "id": "GC-038",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is near minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322419,
+      0.46722419
+    ]
+  },
+  {
+    "id": "GC-039",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 9,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is near maximum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.89319203,
+      0.89719203
+    ]
+  },
+  {
+    "id": "GC-040",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 10,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is at maximum.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.9171191,
+      0.9211191
+    ]
+  },
+  {
+    "id": "GC-041",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 11,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Prior corrections outside range 0\u201310"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-042",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": null,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Prior corrections is missing.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Prior corrections missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-043",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": -1,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is below range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Days since closure outside range 0\u2013730"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-044",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 0,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is at minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322995,
+      0.46722995
+    ]
+  },
+  {
+    "id": "GC-045",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 1,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is near minimum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322985,
+      0.46722985
+    ]
+  },
+  {
+    "id": "GC-046",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 729,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is near maximum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46315997,
+      0.46715997
+    ]
+  },
+  {
+    "id": "GC-047",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 730,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is at maximum.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46315987,
+      0.46715987
+    ]
+  },
+  {
+    "id": "GC-048",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 731,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is above range.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Days since closure outside range 0\u2013730"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-049",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": null,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Days since closure is missing.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [
+      "Days since closure filled with training median (363)"
+    ],
+    "triggers": [],
+    "bounds": [
+      0.46319509999999997,
+      0.4671951
+    ]
+  },
+  {
+    "id": "GC-050",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322419,
+      0.46722419
+    ]
+  },
+  {
+    "id": "GC-051",
+    "input": {
+      "channel": "Mail scan",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.47282618,
+      0.47682618
+    ]
+  },
+  {
+    "id": "GC-052",
+    "input": {
+      "channel": "In-person scan",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.4704377,
+      0.4744377
+    ]
+  },
+  {
+    "id": "GC-053",
+    "input": {
+      "channel": "Partner referral",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.41811001999999997,
+      0.42211002
+    ]
+  },
+  {
+    "id": "GC-054",
+    "input": {
+      "channel": "Courier",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Unseen intake channel"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-055",
+    "input": {
+      "channel": "mail scan",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Unseen intake channel"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-056",
+    "input": {
+      "channel": "",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Unseen intake channel"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-057",
+    "input": {
+      "channel": null,
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Intake channel missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-058",
+    "input": {
+      "channel": "Online upload ",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Channels must match an exact category.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Unseen intake channel"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-059",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2025-12-31T00:00:00Z"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322419,
+      0.46722419
+    ]
+  },
+  {
+    "id": "GC-060",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2025-12-30T23:59:59Z"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Feature timestamp older than 24 hours"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-061",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2025-12-31T00:00:01Z"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322419,
+      0.46722419
+    ]
+  },
+  {
+    "id": "GC-062",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:01Z"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Feature timestamp in the future"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-063",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Invalid feature timestamp with UTC offset"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-064",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "bad"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Invalid feature timestamp with UTC offset"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-065",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": null
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Feature timestamp missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-066",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2025-12-31T19:00:00-05:00"
+    },
+    "reason": "Require an offset and accept ages through 24 hours.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322419,
+      0.46722419
+    ]
+  },
+  {
+    "id": "GC-067",
+    "input": {
+      "channel": "Mail scan",
+      "pages": 12,
+      "missing": 4,
+      "legibility": 0.57,
+      "duplicates": 1,
+      "hour": 14,
+      "corrections": 2,
+      "days": 89,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Mail scan checks the whole form.",
+    "status": "scored",
+    "band": "High",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.84634658,
+      0.85034658
+    ]
+  },
+  {
+    "id": "GC-068",
+    "input": {
+      "channel": "Partner referral",
+      "pages": 4,
+      "missing": 2,
+      "legibility": 0.75,
+      "duplicates": 1,
+      "hour": 15,
+      "corrections": 0,
+      "days": 64,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Small partner checks the whole form.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.39790263,
+      0.40190263
+    ]
+  },
+  {
+    "id": "GC-069",
+    "input": {
+      "channel": "Courier",
+      "pages": 420,
+      "missing": 2,
+      "legibility": 0.72,
+      "duplicates": 0,
+      "hour": 13,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2025-12-28T00:00:00Z"
+    },
+    "reason": "Out of distribution checks the whole form.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Unseen intake channel",
+      "Page count outside range 1\u201360",
+      "Feature timestamp older than 24 hours"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-070",
+    "input": {
+      "channel": "In-person scan",
+      "pages": 11,
+      "missing": 1,
+      "legibility": 0.91,
+      "duplicates": 0,
+      "hour": 10,
+      "corrections": 0,
+      "days": null,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Missing history checks the whole form.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [
+      "Days since closure filled with training median (363)"
+    ],
+    "triggers": [],
+    "bounds": [
+      0.12563059,
+      0.12963059
+    ]
+  },
+  {
+    "id": "GC-071",
+    "input": {
+      "channel": "Online upload",
+      "pages": 7,
+      "missing": 0,
+      "legibility": 0.96,
+      "duplicates": 0,
+      "hour": 10,
+      "corrections": 0,
+      "days": 280,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Online upload checks the whole form.",
+    "status": "scored",
+    "band": "Routine",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.07529302,
+      0.07929302
+    ]
+  },
+  {
+    "id": "GC-072",
+    "input": {
+      "channel": "Online upload",
+      "pages": 1,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Duplicate count must be below page count"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-073",
+    "input": {
+      "channel": "Online upload",
+      "pages": 2,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 2,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Duplicate count must be below page count"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-074",
+    "input": {
+      "channel": "Online upload",
+      "pages": 10,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 12,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Duplicate count must be below page count"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-075",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": null,
+      "corrections": 1,
+      "days": null,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [
+      "Days since closure filled with training median (363)"
+    ],
+    "triggers": [
+      "Submission hour missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-076",
+    "input": {
+      "channel": "Other",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": null,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [
+      "Days since closure filled with training median (363)"
+    ],
+    "triggers": [
+      "Unseen intake channel"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-077",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 21,
+      "legibility": -1,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Missing fields outside range 0\u201315",
+      "Legibility outside range 0\u20131"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-078",
+    "input": {
+      "channel": "X",
+      "pages": 700,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": -2,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Unseen intake channel",
+      "Page count outside range 1\u201360",
+      "Submission hour outside range 0\u201323"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-079",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": null,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": null,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Legibility missing",
+      "Prior corrections missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-080",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": -1,
+      "legibility": 0.78,
+      "duplicates": -1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [],
+    "triggers": [
+      "Missing fields outside range 0\u201315",
+      "Duplicate pages outside range 0\u201312"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-081",
+    "input": {
+      "channel": null,
+      "pages": null,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": null,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Report all violations and only impute history.",
+    "status": "abstained",
+    "band": "Human review",
+    "warnings": [
+      "Days since closure filled with training median (363)"
+    ],
+    "triggers": [
+      "Intake channel missing",
+      "Page count missing"
+    ],
+    "bounds": null
+  },
+  {
+    "id": "GC-082",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 1,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for missing.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.36976559999999997,
+      0.3737656
+    ]
+  },
+  {
+    "id": "GC-083",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 3,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for missing.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.5591901,
+      0.5631901
+    ]
+  },
+  {
+    "id": "GC-084",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.66,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for legibility.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.56682086,
+      0.57082086
+    ]
+  },
+  {
+    "id": "GC-085",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.65,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for legibility.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.57530977,
+      0.5793097700000001
+    ]
+  },
+  {
+    "id": "GC-086",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 2,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for corrections.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.53448538,
+      0.53848538
+    ]
+  },
+  {
+    "id": "GC-087",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 6,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for hour.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46321326,
+      0.46721326
+    ]
+  },
+  {
+    "id": "GC-088",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 18,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for hour.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46323948,
+      0.46723948
+    ]
+  },
+  {
+    "id": "GC-089",
+    "input": {
+      "channel": "Online upload",
+      "pages": 17,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 21,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for days.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.46322793,
+      0.46722793
+    ]
+  },
+  {
+    "id": "GC-090",
+    "input": {
+      "channel": "Online upload",
+      "pages": 5,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for pages.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.48575219,
+      0.48975219
+    ]
+  },
+  {
+    "id": "GC-091",
+    "input": {
+      "channel": "Online upload",
+      "pages": 20,
+      "missing": 2,
+      "legibility": 0.78,
+      "duplicates": 1,
+      "hour": 11,
+      "corrections": 1,
+      "days": 60,
+      "observed_at": "2026-01-01T00:00:00+00:00"
+    },
+    "reason": "Check a meaningful interior value for pages.",
+    "status": "scored",
+    "band": "Elevated",
+    "warnings": [],
+    "triggers": [],
+    "bounds": [
+      0.4576107,
+      0.4616107
+    ]
+  }
+]

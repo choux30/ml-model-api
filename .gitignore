@@ -1,0 +1,12 @@
+.env
+*.log
+*.py[cod]
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+backend/var/
+node_modules/
+dist/
+.DS_Store

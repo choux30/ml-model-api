@@ -1,0 +1,45 @@
+name: caliber
+x-env: &settings
+  DATABASE_URL: postgresql://caliber:${PG_PASSWORD:?Run setup.sh}@db:5432/caliber
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: caliber
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?Run setup.sh}
+      POSTGRES_DB: caliber
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U caliber -d caliber"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+  backend:
+    build: ./backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment: *settings
+    volumes: ["artifacts:/srv/var"]
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/demo-reader')"]
+      interval: 5s
+      timeout: 4s
+      retries: 60
+  monitor:
+    build: ./backend
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment: *settings
+    command: ["sh","-ec","while true; do python -m app.monitor; sleep 3600; done"]
+  frontend:
+    build: ./frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports: ["127.0.0.1:8080:80"]
+volumes:
+  db: {}
+  artifacts: {}

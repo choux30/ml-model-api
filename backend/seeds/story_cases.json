@@ -1,0 +1,7 @@
+{
+ "Mail scan":{"channel":"Mail scan","pages":12,"missing":4,"legibility":0.57,"duplicates":1,"hour":14,"corrections":2,"days":89},
+ "Small partner":{"channel":"Partner referral","pages":4,"missing":2,"legibility":0.75,"duplicates":1,"hour":15,"corrections":0,"days":64},
+ "Out of distribution":{"channel":"Courier","pages":420,"missing":2,"legibility":0.72,"duplicates":0,"hour":13,"corrections":1,"days":60,"age":49},
+ "Missing history":{"channel":"In-person scan","pages":11,"missing":1,"legibility":0.91,"duplicates":0,"hour":10,"corrections":0,"days":null},
+ "Online upload":{"channel":"Online upload","pages":7,"missing":0,"legibility":0.96,"duplicates":0,"hour":10,"corrections":0,"days":280}
+}
