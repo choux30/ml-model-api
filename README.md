@@ -2,6 +2,8 @@ This system uses synthetic operational records only and estimates the probabilit
 
 # Caliber | ML Model API
 
+**[Live demo](https://caliber.kaseymerschoff.com/)** · Offline preview of saved synthetic results; the connected service runs locally.
+
 A challenger ranked synthetic packets better and captured 80 fewer reviews than the baseline on one small slice of shadow traffic. Caliber keeps it out of service. The project follows a model from a reproducible training run through paired scoring, a blocked promotion and an isolated rollback drill.
 
 [![Caliber checks](https://github.com/choux30/ml-model-api/actions/workflows/ci.yml/badge.svg)](https://github.com/choux30/ml-model-api/actions/workflows/ci.yml)
